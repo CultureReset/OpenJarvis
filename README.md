@@ -1,11 +1,23 @@
-> **CultureReset fork of [open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis).** Personal AI, On Personal Devices.
->
-> - **Why it is here:** A public fork of OpenJarvis, the assistant backend NODE uses as its chat front end.
-> - **Does anything run from it:** No. NODE runs a separate, patched copy.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/open-jarvis/OpenJarvis).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[open-jarvis/OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** (default branch `main`). Upstream describes itself as: Personal AI, On Personal Devices.
+
+- **Why it is here:** A public fork of OpenJarvis, the assistant backend NODE uses as its chat front end.
+- **Does anything run from it:** No. NODE runs a separate, patched copy.
+- **Sync state:** This copy branched from upstream commit `21b53bc` (2026-09-15). Upstream `main` now has 317 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** Apache-2.0, from upstream. For updates and issues, use [upstream](https://github.com/open-jarvis/OpenJarvis).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `e9f34a9` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+### Other CultureReset branches
+
+These branches on this copy have CultureReset-style names. They are not the default branch and were not reviewed for this README: `claude/repo-code-analysis-y4n1k7`.
+
+The upstream README follows unchanged.
 
 ---
 
